@@ -1,0 +1,22 @@
+[package]
+name = "livetrans-live"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Rust-owned continuous audio-to-caption session and event boundary for LiveTrans"
+
+[dependencies]
+anyhow = "1"
+livetrans-audio = { path = "../livetrans-audio" }
+livetrans-engine = { path = "../livetrans-engine" }
+livetrans-pipeline = { path = "../livetrans-pipeline" }
+livetrans-speaker = { path = "../livetrans-speaker" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+livetrans-core = { path = "../livetrans-core" }
+livetrans-translation = { path = "../livetrans-translation" }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_System_ProcessStatus", "Win32_System_Threading"] }

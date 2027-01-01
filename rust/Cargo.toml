@@ -1,0 +1,28 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/livetrans-cpui-probe",
+    "crates/livetrans-audio",
+    "crates/livetrans-engine",
+    "crates/livetrans-core",
+    "crates/livetrans-translation",
+    "crates/livetrans-cpu-asr",
+    "crates/livetrans-pipeline",
+    "crates/livetrans-live",
+    "crates/livetrans-vad",
+    "crates/livetrans-speaker",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Local ct2rs 0.12.0 extensions: in-memory Whisper loading and variable
+# encoder padding for Silero-delimited utterances. No native engine changes.
+[patch.crates-io]
+ct2rs = { path = "vendor/ct2rs" }
+# CPUI 0.4.3 with a two-file Select-menu patch: keep ListBoxOption selected
+# semantics, but do not paint CPUI's trailing check glyph, matching Flutter's
+# DropdownButton. See vendor/cpui/README.livetrans.md.
+cpui = { path = "vendor/cpui" }

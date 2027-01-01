@@ -1,0 +1,385 @@
+{
+ "source": "https://www.manythings.org/anki/cmn-eng.zip",
+ "authors": "Tatoeba.org contributors listed per sentence and www.manythings.org/anki",
+ "license": "https://creativecommons.org/licenses/by/2.0/fr/",
+ "changes": "Reviewed subset, deduplicated, case and punctuation normalized",
+ "input_rows": 32028,
+ "sha256": "d606361aa7312dcdfb15ef4fc51cb1e7ed8bc2dc608a7b192626cd36e8403106",
+ "entries": {
+  "hi": {
+   "zh": "你好",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #538123 (CM) & #4857568 (musclegirlxyp)",
+   "count": 1
+  },
+  "wait": {
+   "zh": "等一下",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1744314 (belgavox) & #5092613 (mirrorvan)",
+   "count": 1
+  },
+  "hello": {
+   "zh": "你好",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #373330 (CK) & #4857568 (musclegirlxyp)",
+   "count": 1
+  },
+  "i try": {
+   "zh": "我试试",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #20776 (CK) & #8870261 (will66)",
+   "count": 1
+  },
+  "i won": {
+   "zh": "我赢了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2005192 (CK) & #5102367 (mirrorvan)",
+   "count": 1
+  },
+  "oh no": {
+   "zh": "不会吧",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1299275 (CK) & #5092475 (mirrorvan)",
+   "count": 1
+  },
+  "got it?": {
+   "zh": "懂了吗？",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #455353 (CM) & #2032276 (ydcok)",
+   "count": 1
+  },
+  "i know": {
+   "zh": "我知道",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #319990 (CK) & #3378015 (GlossaMatik)",
+   "count": 1
+  },
+  "no way": {
+   "zh": "不可能",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2175 (CM) & #503298 (fucongcong)",
+   "count": 1
+  },
+  "really?": {
+   "zh": "真的？",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #373216 (kotobaboke) & #1397360 (mtdot)",
+   "count": 1
+  },
+  "thanks": {
+   "zh": "谢谢",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #448645 (CK) & #4878949 (musclegirlxyp)",
+   "count": 1
+  },
+  "try it": {
+   "zh": "试试吧",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #4756252 (cairnhead) & #4757237 (ryanwoo)",
+   "count": 1
+  },
+  "why me?": {
+   "zh": "为什么是我？",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #24958 (CK) & #796834 (fucongcong)",
+   "count": 1
+  },
+  "awesome": {
+   "zh": "太棒了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #11790290 (ddnktr) & #13142057 (JackyJiaqiSun)",
+   "count": 1
+  },
+  "be calm": {
+   "zh": "冷静点",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1916317 (CK) & #5092667 (mirrorvan)",
+   "count": 1
+  },
+  "be fair": {
+   "zh": "公平点",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1916316 (CK) & #5092666 (mirrorvan)",
+   "count": 1
+  },
+  "come in": {
+   "zh": "进来",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #348091 (Hertz) & #5102310 (mirrorvan)",
+   "count": 2
+  },
+  "go home": {
+   "zh": "回家",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2230769 (CK) & #3212768 (GlossaMatik)",
+   "count": 1
+  },
+  "goodbye": {
+   "zh": "再见",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #516745 (minshirui) & #336477 (fucongcong)",
+   "count": 1
+  },
+  "help me": {
+   "zh": "帮我一下",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #266065 (Zifre) & #332800 (fucongcong)",
+   "count": 1
+  },
+  "i agree": {
+   "zh": "我同意",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #436281 (lukaszpp) & #333224 (fucongcong)",
+   "count": 1
+  },
+  "i'm sad": {
+   "zh": "我很难过",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #317741 (CK) & #333736 (fucongcong)",
+   "count": 1
+  },
+  "i'm shy": {
+   "zh": "我很害羞",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2203346 (CK) & #6535146 (xjjAstrus)",
+   "count": 1
+  },
+  "it's ok": {
+   "zh": "没关系",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #413756 (CK) & #333730 (fucongcong)",
+   "count": 1
+  },
+  "it's me": {
+   "zh": "是我",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #42400 (sysko) & #335161 (fucongcong)",
+   "count": 1
+  },
+  "keep it": {
+   "zh": "留着吧",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1913087 (CK) & #5092637 (mirrorvan)",
+   "count": 1
+  },
+  "perfect": {
+   "zh": "完美",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #374568 (blay_paul) & #5092133 (mirrorvan)",
+   "count": 1
+  },
+  "see you": {
+   "zh": "再见",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1151432 (Roggy) & #336477 (fucongcong)",
+   "count": 1
+  },
+  "tell me": {
+   "zh": "告诉我",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1913090 (CK) & #9965594 (GlossaMatik)",
+   "count": 1
+  },
+  "wake up": {
+   "zh": "醒醒",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #323780 (CK) & #5102191 (mirrorvan)",
+   "count": 1
+  },
+  "we know": {
+   "zh": "我们知道",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1556167 (shanghainese) & #5102291 (mirrorvan)",
+   "count": 1
+  },
+  "welcome": {
+   "zh": "欢迎",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #138919 (CM) & #343770 (fucongcong)",
+   "count": 1
+  },
+  "who won?": {
+   "zh": "谁赢了？",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2005190 (CK) & #5102365 (mirrorvan)",
+   "count": 1
+  },
+  "why not?": {
+   "zh": "为什么不？",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #30545 (CK) & #796839 (fucongcong)",
+   "count": 1
+  },
+  "back off": {
+   "zh": "后退",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1954264 (CK) & #10981524 (Elaineeeeee)",
+   "count": 1
+  },
+  "get down": {
+   "zh": "趴下",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #268087 (CM) & #5102178 (mirrorvan)",
+   "count": 1
+  },
+  "good job": {
+   "zh": "做得好",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1021038 (Quazel) & #4261676 (egg0073)",
+   "count": 1
+  },
+  "how cute": {
+   "zh": "真可爱",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #36097 (CM) & #13046531 (maina)",
+   "count": 1
+  },
+  "hurry up": {
+   "zh": "快点",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1329 (brauliobezerra) & #512039 (fucongcong)",
+   "count": 2
+  },
+  "i did it": {
+   "zh": "我做到了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2549832 (CK) & #8709238 (crescat)",
+   "count": 1
+  },
+  "i forgot": {
+   "zh": "我忘了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #436603 (lukaszpp) & #335875 (fucongcong)",
+   "count": 1
+  },
+  "i'm back": {
+   "zh": "我回来了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #564159 (darinmex) & #10153684 (GlossaMatik)",
+   "count": 1
+  },
+  "i'm busy": {
+   "zh": "我很忙",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #261721 (CK) & #819333 (Martha)",
+   "count": 1
+  },
+  "i'm cold": {
+   "zh": "我冷",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #455947 (lukaszpp) & #471387 (fucongcong)",
+   "count": 1
+  },
+  "i'm fine": {
+   "zh": "我很好",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #257272 (Eldad) & #794004 (fucongcong)",
+   "count": 1
+  },
+  "i'm sick": {
+   "zh": "我病了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #780304 (vgigregg) & #2757252 (cienias)",
+   "count": 1
+  },
+  "let's go": {
+   "zh": "走吧",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #241077 (CK) & #334277 (fucongcong)",
+   "count": 1
+  },
+  "look out": {
+   "zh": "当心",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #20719 (CK) & #5092162 (mirrorvan)",
+   "count": 1
+  },
+  "sit down": {
+   "zh": "请坐",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1553397 (CK) & #5780574 (verdastelo9604)",
+   "count": 1
+  },
+  "stand up": {
+   "zh": "起立",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1573801 (donkirkby) & #1746081 (sadhen)",
+   "count": 1
+  },
+  "terrific": {
+   "zh": "很棒",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #52022 (Zifre) & #5092136 (mirrorvan)",
+   "count": 1
+  },
+  "they won": {
+   "zh": "他们赢了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1618734 (CK) & #5092506 (mirrorvan)",
+   "count": 1
+  },
+  "trust me": {
+   "zh": "相信我",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #954991 (CM) & #5092404 (mirrorvan)",
+   "count": 1
+  },
+  "try this": {
+   "zh": "试试这个",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1916311 (CK) & #8715853 (crescat)",
+   "count": 1
+  },
+  "use this": {
+   "zh": "请用这个",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1954278 (CK) & #9490109 (jin1)",
+   "count": 1
+  },
+  "answer me": {
+   "zh": "回答我",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #251060 (Eldad) & #784532 (fucongcong)",
+   "count": 1
+  },
+  "calm down": {
+   "zh": "冷静点",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #435575 (CK) & #5092667 (mirrorvan)",
+   "count": 1
+  },
+  "catch him": {
+   "zh": "抓住他",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #449029 (CK) & #5092265 (mirrorvan)",
+   "count": 1
+  },
+  "don't cry": {
+   "zh": "别哭",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #953247 (CK) & #4265201 (notabene)",
+   "count": 1
+  },
+  "fantastic": {
+   "zh": "很棒",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #433511 (CK) & #5092136 (mirrorvan)",
+   "count": 1
+  },
+  "follow me": {
+   "zh": "请跟我来",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #250135 (CK) & #466246 (fucongcong)",
+   "count": 1
+  },
+  "forget it": {
+   "zh": "算了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #20398 (Eldad) & #400312 (GlossaMatik)",
+   "count": 1
+  },
+  "good luck": {
+   "zh": "祝你好运",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #239431 (sacredceltic) & #812490 (fucongcong)",
+   "count": 1
+  },
+  "goodnight": {
+   "zh": "晚安",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #7822164 (sharris123) & #4463431 (maple)",
+   "count": 1
+  },
+  "hands off": {
+   "zh": "别碰",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #268620 (CM) & #8870260 (will66)",
+   "count": 1
+  },
+  "he's busy": {
+   "zh": "他很忙",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2535641 (CM) & #343715 (fucongcong)",
+   "count": 1
+  },
+  "how awful": {
+   "zh": "太可怕了",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #72077 (CM) & #5102161 (mirrorvan)",
+   "count": 1
+  },
+  "how weird": {
+   "zh": "真奇怪",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #4462562 (CK) & #1705791 (sadhen)",
+   "count": 1
+  },
+  "i give up": {
+   "zh": "我放弃",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #241200 (CK) & #5102250 (mirrorvan)",
+   "count": 1
+  },
+  "i hope so": {
+   "zh": "我希望如此",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #51142 (CK) & #333103 (fucongcong)",
+   "count": 1
+  },
+  "i promise": {
+   "zh": "我向你保证",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #2111800 (CK) & #502727 (fucongcong)",
+   "count": 1
+  },
+  "i'm sorry": {
+   "zh": "对不起",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #38387 (CK) & #472304 (fucongcong)",
+   "count": 1
+  },
+  "i'm tired": {
+   "zh": "我很累",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1705 (brauliobezerra) & #397734 (GlossaMatik)",
+   "count": 1
+  },
+  "is it you?": {
+   "zh": "是你吗？",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #1259560 (Scott) & #10696048 (GlossaMatik)",
+   "count": 1
+  },
+  "no problem": {
+   "zh": "没问题",
+   "credit": "CC-BY 2.0 (France) Attribution: tatoeba.org #413611 (blay_paul) & #2043289 (sadhen)",
+   "count": 2
+  }
+ }
+}

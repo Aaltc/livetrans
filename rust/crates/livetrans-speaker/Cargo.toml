@@ -1,0 +1,15 @@
+[package]
+name = "livetrans-speaker"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "LiveTrans Rust-owned CAM++ speaker embedding boundary using sherpa-onnx"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+libloading = "0.8"
+serde_json = "1"
+
+[dev-dependencies]
+hound = "3.5"

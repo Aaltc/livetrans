@@ -1,0 +1,17 @@
+[package]
+name = "livetrans-pipeline"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Rust-owned LiveTrans caption pipeline over explicit ASR backends, bounded translation cache and one Opus-MT worker"
+
+[dependencies]
+anyhow = "1"
+hound = "3.5"
+livetrans-core = { path = "../livetrans-core" }
+livetrans-cpu-asr = { path = "../livetrans-cpu-asr" }
+livetrans-engine = { path = "../livetrans-engine" }
+livetrans-vad = { path = "../livetrans-vad" }
+livetrans-translation = { path = "../livetrans-translation" }
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }

@@ -1,0 +1,3 @@
+[env]
+# cmake-rs 0.1.58 overwrites MSVC Release flags for its implicit VS generator.
+CMAKE_TOOLCHAIN_FILE_x86_64_pc_windows_msvc = { value = "scripts/ct2-msvc.cmake", relative = true }

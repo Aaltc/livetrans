@@ -1,0 +1,13 @@
+[package]
+name = "livetrans-audio"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Rust-owned WASAPI audio capture, normalization and 16 kHz mono PCM conversion for LiveTrans"
+
+[dependencies]
+anyhow = "1"
+cpal = "0.15.3"
+livetrans-core = { path = "../livetrans-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
